@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For a special person 💖💖</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    overflow-x: hidden;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #ffe0eb, #fff5f8, #ffd0df);
+}
+
+h1 {
+    color: #b52c58;
+    font-size: 34px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #a34b68;
+    margin-bottom: 5px;
+}
+
+.bouquet {
+    width: min(100%, 440px);
+    height: auto;
+}
+
+.message {
+    display: none;
+    color: #a52b55;
+    font-size: 19px;
+    text-align: center;
+    line-height: 1.7;
+    margin: 12px;
+    animation: appear 1s ease;
+}
+
+button {
+    background: #d94d79;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 26px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #d94d7950;
+}
+
+button:hover {
+    background: #b52c58;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #e85b88;
+    animation: floatUp 7s linear forwards;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>For my love 😍 , my wifee 😘 , my world💖 , my everything 💝</h1>
+<p class="subtitle">A little bouquet for you sonaaaa ❤❤</p>
+
+<svg class="bouquet" viewBox="0 0 500 600"
+     xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#ffe1eb"/>
+        <stop offset=".5" stop-color="#f5a9c1"/>
+        <stop offset="1" stop-color="#d96d94"/>
+    </linearGradient>
+
+    <linearGradient id="stem" x1="0" y1="0" x2="1" y2="0">
+        <stop stop-color="#245b35"/>
+        <stop offset=".5" stop-color="#65a765"/>
+        <stop offset="1" stop-color="#28663c"/>
+    </linearGradient>
+
+    <linearGradient id="redRose" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#ff9bad"/>
+        <stop offset=".5" stop-color="#dc2851"/>
+        <stop offset="1" stop-color="#8f1536"/>
+    </linearGradient>
+
+    <linearGradient id="pinkRose" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#ffd0df"/>
+        <stop offset=".5" stop-color="#ee6b9a"/>
+        <stop offset="1" stop-color="#ae2757"/>
+    </linearGradient>
+
+    <linearGradient id="lily" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#fffafa"/>
+        <stop offset=".6" stop-color="#f5dce7"/>
+        <stop offset="1" stop-color="#e9a9c3"/>
+    </linearGradient>
+
+    <linearGradient id="tulip" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#ffc6dc"/>
+        <stop offset=".5" stop-color="#ef6592"/>
+        <stop offset="1" stop-color="#b52d61"/>
+    </linearGradient>
+</defs>
+
+<!-- Stems -->
+<g fill="none" stroke="url(#stem)"
+   stroke-width="8" stroke-linecap="round">
+    <path d="M250 170 Q245 300 250 465"/>
+    <path d="M150 170 Q170 310 230 465"/>
+    <path d="M350 170 Q330 310 270 465"/>
+    <path d="M205 195 Q215 320 240 465"/>
+    <path d="M295 195 Q285 320 260 465"/>
+</g>
+
+<!-- Outer bouquet leaves -->
+<g fill="#438b50" stroke="#28663c" stroke-width="2">
+
+    <!-- Far left leaves -->
+    <path d="M165 300 Q90 270 75 205
+             Q145 225 165 300Z"/>
+    <path d="M165 300 Q120 255 95 225"
+          fill="none" stroke="#a5d28b" stroke-width="2"/>
+
+    <path d="M180 355 Q105 345 80 290
+             Q150 295 180 355Z"/>
+    <path d="M180 355 Q130 325 105 310"
+          fill="none" stroke="#a5d28b" stroke-width="2"/>
+
+    <!-- Far right leaves -->
+    <path d="M335 300 Q410 270 425 205
+             Q355 225 335 300Z"/>
+    <path d="M335 300 Q380 255 405 225"
+          fill="none" stroke="#a5d28b" stroke-width="2"/>
+
+    <path d="M320 355 Q395 345 420 290
+             Q350 295 320 355Z"/>
+    <path d="M320 355 Q370 325 395 310"
+          fill="none" stroke="#a5d28b" stroke-width="2"/>
+
+    <!-- Lower outer leaves -->
+    <path d="M195 390 Q130 390 105 345
+             Q165 345 195 390Z"/>
+
+    <path d="M305 390 Q370 390 395 345
+             Q335 345 305 390Z"/>
+
+</g>
+
+<!-- LEFT OUTER ROSE -->
+<g transform="translate(150 155)">
+    <g fill="url(#redRose)" stroke="#a91d42" stroke-width="2">
+        <ellipse cx="0" cy="-20" rx="22" ry="34"/>
+        <ellipse cx="-25" cy="-7" rx="20" ry="30"
+                 transform="rotate(-45 -25 -7)"/>
+        <ellipse cx="25" cy="-7" rx="20" ry="30"
+                 transform="rotate(45 25 -7)"/>
+        <ellipse cx="-16" cy="16" rx="20" ry="27"
+                 transform="rotate(-65 -16 16)"/>
+        <ellipse cx="16" cy="16" rx="20" ry="27"
+                 transform="rotate(65 16 16)"/>
+        <ellipse cx="0" cy="2" rx="15" ry="20"/>
+    </g>
+    <path d="M-8 3 Q0 -15 8 3 Q0 17 -8 3Z"
+          fill="#86132f"/>
+</g>
+
+<!-- MIDDLE TULIP -->
+<g transform="translate(250 120)">
+    <path d="M-48 25
+             Q-58 -15 -30 -55
+             Q-18 -27 -8 -60
+             Q8 -30 18 -60
+             Q50 -18 45 25
+             Q25 55 0 48
+             Q-25 55 -48 25Z"
+          fill="url(#tulip)" stroke="#b52d61" stroke-width="2"/>
+
+    <path d="M-30 -40 Q-20 5 -5 30"
+          fill="none" stroke="#ffe1eb" stroke-width="3"/>
+
+    <path d="M15 -40 Q15 0 8 30"
+          fill="none" stroke="#ffe1eb" stroke-width="3"/>
+</g>
+
+<!-- RIGHT OUTER ROSE -->
+<g transform="translate(350 155)">
+    <g fill="url(#pinkRose)" stroke="#a91d4c" stroke-width="2">
+        <ellipse cx="0" cy="-20" rx="22" ry="34"/>
+        <ellipse cx="-25" cy="-7" rx="20" ry="30"
+                 transform="rotate(-45 -25 -7)"/>
+        <ellipse cx="25" cy="-7" rx="20" ry="30"
+                 transform="rotate(45 25 -7)"/>
+        <ellipse cx="-16" cy="16" rx="20" ry="27"
+                 transform="rotate(-65 -16 16)"/>
+        <ellipse cx="16" cy="16" rx="20" ry="27"
+                 transform="rotate(65 16 16)"/>
+        <ellipse cx="0" cy="2" rx="15" ry="20"/>
+    </g>
+    <path d="M-8 3 Q0 -15 8 3 Q0 17 -8 3Z"
+          fill="#a91d4c"/>
+</g>
+
+<!-- LEFT LILY -->
+<g transform="translate(185 230)">
+    <g fill="url(#lily)" stroke="#d99bb5" stroke-width="2">
+        <ellipse cx="0" cy="-25" rx="15" ry="40"/>
+        <ellipse cx="-22" cy="-10" rx="16" ry="39"
+                 transform="rotate(-45 -22 -10)"/>
+        <ellipse cx="22" cy="-10" rx="16" ry="39"
+                 transform="rotate(45 22 -10)"/>
+        <ellipse cx="-15" cy="12" rx="14" ry="36"
+                 transform="rotate(-70 -15 12)"/>
+        <ellipse cx="15" cy="12" rx="14" ry="36"
+                 transform="rotate(70 15 12)"/>
+    </g>
+    <g stroke="#d99b42" stroke-width="2">
+        <path d="M0 0 L-5 -30 M0 0 L10 -28 M0 0 L20 -15"/>
+    </g>
+    <g fill="#d99b42">
+        <circle cx="-5" cy="-30" r="3"/>
+        <circle cx="10" cy="-28" r="3"/>
+        <circle cx="20" cy="-15" r="3"/>
+    </g>
+</g>
+
+<!-- RIGHT LILY -->
+<g transform="translate(315 230)">
+    <g fill="url(#lily)" stroke="#d99bb5" stroke-width="2">
+        <ellipse cx="0" cy="-25" rx="15" ry="40"/>
+        <ellipse cx="-22" cy="-10" rx="16" ry="39"
+                 transform="rotate(-45 -22 -10)"/>
+        <ellipse cx="22" cy="-10" rx="16" ry="39"
+                 transform="rotate(45 22 -10)"/>
+        <ellipse cx="-15" cy="12" rx="14" ry="36"
+                 transform="rotate(-70 -15 12)"/>
+        <ellipse cx="15" cy="12" rx="14" ry="36"
+                 transform="rotate(70 15 12)"/>
+    </g>
+    <g stroke="#d99b42" stroke-width="2">
+        <path d="M0 0 L-5 -30 M0 0 L10 -28 M0 0 L20 -15"/>
+    </g>
+    <g fill="#d99b42">
+        <circle cx="-5" cy="-30" r="3"/>
+        <circle cx="10" cy="-28" r="3"/>
+        <circle cx="20" cy="-15" r="3"/>
+    </g>
+</g>
+
+<!-- Extra small roses -->
+<g transform="translate(215 300) scale(.65)">
+    <g fill="url(#pinkRose)">
+        <ellipse cx="0" cy="-20" rx="22" ry="34"/>
+        <ellipse cx="-25" cy="-7" rx="20" ry="30"/>
+        <ellipse cx="25" cy="-7" rx="20" ry="30"/>
+        <ellipse cx="0" cy="5" rx="16" ry="20"/>
+    </g>
+</g>
+
+<g transform="translate(285 300) scale(.65)">
+    <g fill="url(#redRose)">
+        <ellipse cx="0" cy="-20" rx="22" ry="34"/>
+        <ellipse cx="-25" cy="-7" rx="20" ry="30"/>
+        <ellipse cx="25" cy="-7" rx="20" ry="30"/>
+        <ellipse cx="0" cy="5" rx="16" ry="20"/>
+    </g>
+</g>
+
+<!-- Bouquet wrapping -->
+<path d="M90 260
+         Q250 340 410 260
+         L330 490
+         Q250 525 170 490Z"
+      fill="url(#paper)" stroke="#d47b9d" stroke-width="3"/>
+
+<path d="M90 260 Q250 370 410 260"
+      fill="none" stroke="#fff0f5" stroke-width="5"/>
+
+<path d="M90 260 L250 490 L170 490Z"
+      fill="#fff0f5" opacity=".35"/>
+
+<path d="M410 260 L250 490 L330 490Z"
+      fill="#b94d79" opacity=".15"/>
+
+<!-- Ribbon -->
+<path d="M170 420 Q250 450 330 420"
+      fill="none" stroke="#b52c58" stroke-width="12"
+      stroke-linecap="round"/>
+
+<path d="M250 430 Q200 400 185 435
+         Q205 465 250 440Z"
+      fill="#f28bab" stroke="#b52c58" stroke-width="2"/>
+
+<path d="M250 430 Q300 400 315 435
+         Q295 465 250 440Z"
+      fill="#f28bab" stroke="#b52c58" stroke-width="2"/>
+
+<path d="M242 440 L220 490 L250 475 L258 440Z"
+      fill="#d94d79"/>
+
+<path d="M258 440 L280 490 L250 475 L242 440Z"
+      fill="#f28bab"/>
+
+<ellipse cx="250" cy="435" rx="13" ry="12"
+         fill="#b52c58"/>
+
+<!-- Name tag -->
+<g transform="rotate(-5 250 515)">
+    <rect x="190" y="500" width="120" height="35"
+          rx="8" fill="#fff3f7"
+          stroke="#c84e78" stroke-width="2"/>
+    <text x="250" y="523" text-anchor="middle"
+          font-size="17" fill="#a52b55">
+        For my baby ❤️
+    </text>
+</g>
+
+</svg>
+
+<div class="message" id="message">
+    You make my days more beautiful.You are a special person to me pookie.Every flower has its own beauty,but none could ever bloom as beutifully as the happiness you bring into my life🌹.If my heart were a garden,you are the best and most beautiful in the garden🌹.No matter how many flowers bloom,you will be my favourite one ❤️.<br>
+    This year is my hardest year🥺.But the best part in this year is you💝.You make ordinary moment feel special and the most beautiful memories🌟.You are my favourite hello and the hardest goodbye🥺.
+    Love you my Pookie 💝💝😘😘😍😍😘💕💕😍😍💖💖😊😊💋💋
+</div>
+
+<button onclick="showMessage()">
+    Open your letter sonaa ❤️
+</button>
+
+<script>
+function showMessage() {
+    document.getElementById("message").style.display = "block";
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "♥";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 20) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 9000);
+}
+
+setInterval(createHeart, 700);
+</script>
+
+</body>
+</html>
